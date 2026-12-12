@@ -1,248 +1,504 @@
+
 <!DOCTYPE HTML>
 <!--
-	Solid State by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+    Solid State by HTML5 UP
+    html5up.net | @ajlkn
+    Free under the CCA 3.0 license
 -->
-<html>
-	<head>
-		<title>Solid State by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<html lang="en">
+<head>
+    <title>Safia Ben Halim | Engineering Portfolio</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript>
+        <link rel="stylesheet" href="assets/css/noscript.css" />
+    </noscript>
 
-		<!-- Page Wrapper -->
-			<div id="page-wrapper">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
 
-				<!-- Header -->
-					<header id="header" class="alt">
-						<h1><a href="index.html">Solid State</a></h1>
-						<nav>
-							<a href="#menu">Menu</a>
-						</nav>
-					</header>
+        .wrapper.spotlight .image {
+            border-radius: 12px;
+            width: 45%;
+            overflow: hidden;
+        }
 
-				<!-- Menu -->
-					<nav id="menu">
-						<div class="inner">
-							<h2>Menu</h2>
-							<ul class="links">
-								<li><a href="index.html">Home</a></li>
-								<li><a href="generic.html">Generic</a></li>
-								<li><a href="elements.html">Elements</a></li>
-								<li><a href="#">Log In</a></li>
-								<li><a href="#">Sign Up</a></li>
-							</ul>
-							<a href="#" class="close">Close</a>
-						</div>
-					</nav>
+        .wrapper.spotlight .image img {
+            border-radius: 12px;
+            width: 100%;
+        }
 
-				<!-- Banner -->
-					<section id="banner">
-						<div class="inner">
-							<div class="logo"><span class="icon fa-gem"></span></div>
-							<h2>Asteroid Mining Game<</h2>
-							<p>A 2D Space Mining Game Developed Using Python & Pygame<a href="http://html5up.net">HTML5 UP</a></p>
-						</div>
-					</section>
+        .hero-image {
+            width: 100%;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.15);
+            margin-top: 25px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+        }
 
-				<!-- Wrapper -->
-					<section id="wrapper">
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
 
-						<!-- One -->
-							<section id="one" class="wrapper spotlight style1">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/pic01.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">About the Game</h2>
-										<p>
-										Asteroid Mining Game is a 2D space-themed game 
-										developed using Python and Pygame.
+        .tech-tags span {
+            padding: 6px 15px;
+            border: 1px solid #65c7ed;
+            border-radius: 20px;
+            color: #a5ddf5;
+            font-size: 0.8em;
+        }
 
-										The player controls a mining spacecraft,
-										collects valuable resources from asteroids,
-										and returns to a space station to sell them.
-											
-										The objective is to earn 2,500 credits
-										while keeping the spacecraft operational.
-										</p>
-										<a href="#" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+        .features article .image img {
+            width: 100%;
+            border-radius: 8px;
+        }
 
-						<!-- Two -->
-							<section id="two" class="wrapper alt spotlight style2">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/pic02.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">How to Play</h2>
-										<p>
-										Players navigate through an asteroid field,
-										use a mining beam to break apart asteroids,
-										and collect the released resources.
-											
-										Once the cargo hold is full, players return
-										to the space station to sell their materials
-										and purchase upgrades.
-											
-										Players must also avoid collisions,
-										which can damage the spacecraft.
-										</p>
-										<a href="#" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+        .features article {
+            transition: transform 0.25s ease;
+        }
 
-						<!-- Three -->
-							<section id="three" class="wrapper spotlight style3">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/pic03.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Game Features</h2>
-										<p>
-										The game includes asteroid mining, resource
-										collection, a cargo system, spacecraft damage,
-										and a space station.
-										
-										Players can purchase upgrades to improve
-										their mining speed, cargo capacity,
-										engine performance, and spacecraft durability.
-										</p>
-										<a href="#" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+        .features article:hover {
+            transform: translateY(-5px);
+        }
 
-						
-						<!-- Four -->
-						<section id="four" class="wrapper alt style1">
-							<div class="inner">
-						
-								<h2 class="major">Game Development</h2>
-								<p>
-									I developed my Asteroid Mining Game using
-									Python and Pygame as part of my first-semester
-									Programming I course. The project helped me
-									practice object-oriented programming, game
-									logic, and organizing code into separate files.
-								</p>
-						
-								<section class="features">
-						
-									<article>
-										<a href="#" class="image">
-											<img src="images/pic04.jpg" alt="Python" />
-										</a>
-										<h3 class="major">Python & Pygame</h3>
-										<p>
-											Python was used to program the game,
-											while Pygame handled graphics,
-											player input, and game updates.
-										</p>
-									</article>
-						
-									<article>
-										<a href="#" class="image">
-											<img src="images/pic05.jpg" alt="Game Mechanics" />
-										</a>
-										<h3 class="major">Game Mechanics</h3>
-										<p>
-											I implemented spacecraft movement,
-											asteroid mining, resource collection,
-											collisions, and an upgrade system.
-										</p>
-									</article>
-						
-									<article>
-										<a href="#" class="image">
-											<img src="images/pic06.jpg" alt="Code Structure" />
-										</a>
-										<h3 class="major">Code Structure</h3>
-										<p>
-											The game uses separate Python files
-											and classes to organize the spacecraft,
-											asteroids, space station, and interface.
-										</p>
-									</article>
-						
-									<article>
-										<a href="#" class="image">
-											<img src="images/pic07.jpg" alt="Learning" />
-										</a>
-										<h3 class="major">What I Learned</h3>
-										<p>
-											This project improved my understanding
-											of Python, object-oriented programming,
-											debugging, and game development.
-										</p>
-									</article>
-						
-								</section>
-						
-							</div>
-						</section>
+        .game-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 30px 0;
+        }
 
-				<!-- Footer -->
-					<section id="footer">
-						<div class="inner">
-							<h2 class="major">About the Developer</h2>
-							<p>
-							Hi! I'm Safia, an Applied Mechatronic Systems
-							student at SRH Berlin.
-							
-							I developed this game as part of my
-							first-semester Programming I course.
-							</p>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="email" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="4"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
-							<ul class="contact">
-								<li class="icon solid fa-home">
-									Untitled Inc<br />
-									1234 Somewhere Road Suite #2894<br />
-									Nashville, TN 00000-0000
-								</li>
-								<li class="icon solid fa-phone">(000) 000-0000</li>
-								<li class="icon solid fa-envelope"><a href="#">information@untitled.tld</a></li>
-								<li class="icon brands fa-twitter"><a href="#">twitter.com/untitled-tld</a></li>
-								<li class="icon brands fa-facebook-f"><a href="#">facebook.com/untitled-tld</a></li>
-								<li class="icon brands fa-instagram"><a href="#">instagram.com/untitled-tld</a></li>
-							</ul>
-							<ul class="copyright">
-								<li>&copy; Untitled Inc. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-							</ul>
-						</div>
-					</section>
+        .stat {
+            padding: 20px 10px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            text-align: center;
+        }
 
-			</div>
+        .stat strong {
+            display: block;
+            color: #65c7ed;
+            font-size: 1.8em;
+        }
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+        .stat span {
+            font-size: 0.8em;
+        }
 
-	</body>
+        @media screen and (max-width: 736px) {
+            .wrapper.spotlight .image {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .game-stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="is-preload">
+
+<div id="page-wrapper">
+
+    <!-- Header -->
+    <header id="header" class="alt">
+        <h1><a href="index.html">Safia Ben Halim</a></h1>
+        <nav>
+            <a href="#menu">Menu</a>
+        </nav>
+    </header>
+
+    <!-- Navigation -->
+    <nav id="menu">
+        <div class="inner">
+            <h2>Menu</h2>
+            <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#one">About the Game</a></li>
+                <li><a href="#two">How to Play</a></li>
+                <li><a href="#three">Game Features</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#four">Development</a></li>
+                <li><a href="#footer">About Me</a></li>
+            </ul>
+            <a href="#" class="close">Close</a>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <section id="banner">
+        <div class="inner">
+
+            <div class="logo">
+                <span class="icon solid fa-rocket"></span>
+            </div>
+
+            <p>Engineering Portfolio | Project 01</p>
+
+            <h2>Asteroid Mining Game</h2>
+
+            <p>A 2D space mining game developed using Python and Pygame.</p>
+
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>Pygame</span>
+                <span>Object-Oriented Programming</span>
+                <span>Game Development</span>
+            </div>
+
+            <img class="hero-image"
+                 src="images/asteroid-gameplay.webp"
+                 alt="Asteroid Mining Game gameplay" />
+
+            <div class="game-stats">
+                <div class="stat">
+                    <strong>2,500</strong>
+                    <span>Credit Goal</span>
+                </div>
+
+                <div class="stat">
+                    <strong>5</strong>
+                    <span>Upgrade Categories</span>
+                </div>
+
+                <div class="stat">
+                    <strong>2D</strong>
+                    <span>Space Simulation</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section id="wrapper">
+
+        <!-- About the Game -->
+        <section id="one" class="wrapper spotlight style1">
+            <div class="inner">
+
+                <a href="images/asteroid-start.webp"
+                   class="image">
+                    <img src="images/asteroid-start.webp"
+                         alt="Spaceship and mining station" />
+                </a>
+
+                <div class="content">
+                    <h2 class="major">About the Game</h2>
+
+                    <p>
+                        Asteroid Mining Game is a 2D space-themed
+                        game developed using Python and Pygame.
+                        The player controls a mining spacecraft,
+                        explores an asteroid field, and collects
+                        valuable resources.
+                    </p>
+
+                    <p>
+                        The objective is to earn 2,500 credits
+                        by mining asteroids and selling resources
+                        while keeping the spacecraft operational.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- How to Play -->
+        <section id="two" class="wrapper alt spotlight style2">
+            <div class="inner">
+
+                <a href="images/asteroid-mining.webp"
+                   class="image">
+                    <img src="images/asteroid-mining.webp"
+                         alt="Laser mining an asteroid" />
+                </a>
+
+                <div class="content">
+                    <h2 class="major">How to Play</h2>
+
+                    <p>
+                        Players navigate through an asteroid field,
+                        use a mining beam to break apart asteroids,
+                        and collect the released resources.
+                    </p>
+
+                    <p>
+                        Once the cargo hold is full, players return
+                        to the space station to sell their materials
+                        and purchase upgrades. Collisions must be
+                        avoided to prevent spacecraft damage.
+                    </p>
+
+                    <h3>Game Controls</h3>
+
+                    <p>
+                        W / A / D — Fly and steer<br>
+                        S — Brake<br>
+                        SPACE — Activate mining drill<br>
+                        E — Dock or undock<br>
+                        ESC — Quit game
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Game Features -->
+        <section id="three" class="wrapper spotlight style3">
+            <div class="inner">
+
+                <a href="images/asteroid-station.webp"
+                   class="image">
+                    <img src="images/asteroid-station.webp"
+                         alt="Mining station upgrade shop" />
+                </a>
+
+                <div class="content">
+                    <h2 class="major">Game Features</h2>
+
+                    <p>
+                        The game includes asteroid mining,
+                        resource collection, cargo management,
+                        spacecraft damage, and an interactive
+                        mining station.
+                    </p>
+
+                    <p>
+                        Players can spend their earned credits
+                        on five different spacecraft upgrades:
+                    </p>
+
+                    <ul>
+                        <li>Cargo Hold</li>
+                        <li>Hull Plating</li>
+                        <li>Mining Drill</li>
+                        <li>Engines</li>
+                        <li>Tractor Beam</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Screenshot Gallery -->
+        <section id="gallery" class="wrapper alt style1">
+            <div class="inner">
+
+                <h2 class="major">Gameplay Gallery</h2>
+
+                <p>
+                    Screenshots captured directly from the game,
+                    demonstrating its main mechanics and interface.
+                    Click any image to view it in full size.
+                </p>
+
+                <section class="features">
+
+                    <article>
+                        <a href="images/asteroid-start.webp"
+                           class="image">
+                            <img src="images/asteroid-start.webp"
+                                 alt="Space exploration" />
+                        </a>
+
+                        <h3 class="major">Space Exploration</h3>
+
+                        <p>
+                            The spacecraft begins its mission
+                            near the mining station.
+                        </p>
+                    </article>
+
+                    <article>
+                        <a href="images/asteroid-mining.webp"
+                           class="image">
+                            <img src="images/asteroid-mining.webp"
+                                 alt="Asteroid mining" />
+                        </a>
+
+                        <h3 class="major">Asteroid Mining</h3>
+
+                        <p>
+                            The mining laser breaks apart asteroids
+                            and releases valuable ore.
+                        </p>
+                    </article>
+
+                    <article>
+                        <a href="images/asteroid-gameplay.webp"
+                           class="image">
+                            <img src="images/asteroid-gameplay.webp"
+                                 alt="Resource collection" />
+                        </a>
+
+                        <h3 class="major">Resource Collection</h3>
+
+                        <p>
+                            Players collect ore while monitoring
+                            cargo capacity and spacecraft health.
+                        </p>
+                    </article>
+
+                    <article>
+                        <a href="images/asteroid-station.webp"
+                           class="image">
+                            <img src="images/asteroid-station.webp"
+                                 alt="Spacecraft upgrades" />
+                        </a>
+
+                        <h3 class="major">Mining Station</h3>
+
+                        <p>
+                            Players sell collected resources,
+                            repair their spacecraft, and purchase
+                            performance upgrades.
+                        </p>
+                    </article>
+
+                    <article>
+                        <a href="images/asteroid-hud.webp"
+                           class="image">
+                            <img src="images/asteroid-hud.webp"
+                                 alt="Game HUD" />
+                        </a>
+
+                        <h3 class="major">Real-Time Interface</h3>
+
+                        <p>
+                            The HUD displays hull integrity,
+                            cargo capacity, earned credits,
+                            and the mission objective.
+                        </p>
+                    </article>
+
+                </section>
+
+            </div>
+        </section>
+
+        <!-- Development -->
+        <section id="four" class="wrapper style2">
+            <div class="inner">
+
+                <h2 class="major">Game Development</h2>
+
+                <p>
+                    I developed this game using Python and Pygame
+                    as part of my first-semester Programming I
+                    course at SRH Berlin.
+                </p>
+
+                <section class="features">
+
+                    <article>
+                        <h3 class="major">01 — Python &amp; Pygame</h3>
+                        <p>
+                            Python was used to implement the game
+                            logic, while Pygame handled graphics,
+                            player input, and real-time updates.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3 class="major">02 — Game Mechanics</h3>
+                        <p>
+                            I implemented spacecraft movement,
+                            asteroid mining, resource collection,
+                            collisions, and an upgrade system.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3 class="major">03 — Code Structure</h3>
+                        <p>
+                            The game uses separate Python files
+                            and classes to organize the spacecraft,
+                            asteroids, space station, and interface.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3 class="major">04 — Learning Outcomes</h3>
+                        <p>
+                            This project improved my understanding
+                            of Python, object-oriented programming,
+                            debugging, problem-solving, and
+                            software development.
+                        </p>
+                    </article>
+
+                </section>
+
+            </div>
+        </section>
+
+    </section>
+
+    <!-- About Me -->
+    <section id="footer">
+        <div class="inner">
+
+            <h2 class="major">About the Developer</h2>
+
+            <p>
+                Hi! I'm Safia Ben Halim, an Applied Mechatronic
+                Systems Engineering student at SRH Berlin.
+            </p>
+
+            <p>
+                My interests include space technology, satellite
+                engineering, robotics, automation, and software
+                development. This portfolio documents my
+                engineering projects and technical development.
+            </p>
+
+            <ul class="contact">
+                <li class="icon solid fa-graduation-cap">
+                    SRH Berlin<br>
+                    Applied Mechatronic Systems Engineering
+                </li>
+
+                <li class="icon solid fa-map-marker-alt">
+                    Berlin, Germany
+                </li>
+
+                <li class="icon brands fa-github">
+                    <a href="https://github.com/safiabh">
+                        GitHub — safiabh
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="copyright">
+                <li>&copy; 2026 Safia Ben Halim.</li>
+                <li>
+                    Design:
+                    <a href="https://html5up.net">HTML5 UP</a>
+                </li>
+            </ul>
+
+        </div>
+    </section>
+
+</div>
+
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
 </html>
+
