@@ -127,6 +127,7 @@
                 <li><a href="#three">Game Features</a></li>
                 <li><a href="#gallery">Gallery</a></li>
                 <li><a href="#four">Development</a></li>
+                <li><a href="#cansat">CanSat Production Line</a></li>
                 <li><a href="#footer">About Me</a></li>
             </ul>
             <a href="#" class="close">Close</a>
@@ -437,6 +438,199 @@
                     </article>
 
                 </section>
+
+            </div>
+        </section>
+
+        <!-- Project 02 - CanSat Production Line -->
+        <section id="cansat" class="wrapper alt style1">
+            <div class="inner">
+
+                <p>Engineering Portfolio | Project 02</p>
+
+                <h2 class="major">CanSat Production Line</h2>
+
+                <p>
+                    An automated manufacturing simulation developed
+                    as part of my Advanced Programming course
+                    at SRH Berlin. The project integrates a Python
+                    backend, a graphical control interface,
+                    an SQLite database, and real-time monitoring.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>Tkinter</span>
+                    <span>SQLite</span>
+                    <span>Prometheus</span>
+                    <span>Grafana</span>
+                    <span>Git &amp; GitHub</span>
+                </div>
+
+                <a href="cansat-hmi.png">
+                    <img class="hero-image"
+                         src="cansat-hmi.png"
+                         alt="CanSat Production Line HMI" />
+                </a>
+
+                <div class="game-stats">
+                    <div class="stat">
+                        <strong>5</strong>
+                        <span>CanSat Components</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>8</strong>
+                        <span>Production Stations</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>6</strong>
+                        <span>Monitoring Metrics</span>
+                    </div>
+                </div>
+
+                <h2 class="major">Product Overview</h2>
+
+                <p>
+                    A CanSat is a miniature satellite designed
+                    to fit within the dimensions of a beverage can.
+                    This project simulates the automated
+                    manufacturing and assembly of five essential
+                    CanSat components.
+                </p>
+
+                <ul>
+                    <li>Structural Housing</li>
+                    <li>Microcontroller</li>
+                    <li>Sensor Module</li>
+                    <li>Battery</li>
+                    <li>Communication Module</li>
+                </ul>
+
+                <h2 class="major">Production Process</h2>
+
+                <p>
+                    Component Manufacturing &rarr;
+                    Quality Control &rarr;
+                    Assembly &rarr;
+                    Final Inspection &rarr;
+                    Packaging
+                </p>
+
+                <p>
+                    Defective components are rejected and replaced
+                    before assembly. Completed CanSats undergo
+                    final inspection before successful units
+                    are packaged.
+                </p>
+
+                <h2 class="major">System Architecture</h2>
+
+                <section class="features">
+
+                    <article>
+                        <a href="cansat-backend.png" class="image">
+                            <img src="cansat-backend.png"
+                                 alt="Python production backend" />
+                        </a>
+
+                        <h3 class="major">01 - Python Backend</h3>
+
+                        <p>
+                            Object-oriented programming controls
+                            component manufacturing, quality
+                            inspection, assembly and packaging.
+                        </p>
+                    </article>
+
+                    <article>
+                        <a href="cansat-hmi.png" class="image">
+                            <img src="cansat-hmi.png"
+                                 alt="Human Machine Interface" />
+                        </a>
+
+                        <h3 class="major">02 - HMI Frontend</h3>
+
+                        <p>
+                            A Tkinter interface provides production
+                            controls, live statistics, station
+                            statuses and a production log.
+                        </p>
+                    </article>
+
+                    <article>
+                        <a href="cansat-database.png" class="image">
+                            <img src="cansat-database.png"
+                                 alt="SQLite production records" />
+                        </a>
+
+                        <h3 class="major">03 - SQLite Database</h3>
+
+                        <p>
+                            Production records are stored in a
+                            database, including component serial
+                            numbers, inspection results, packaging
+                            status and timestamps.
+                        </p>
+                    </article>
+
+                    <article>
+                        <a href="cansat-prometheus.png" class="image">
+                            <img src="cansat-prometheus.png"
+                                 alt="Prometheus target connection" />
+                        </a>
+
+                        <h3 class="major">04 - Prometheus Monitoring</h3>
+
+                        <p>
+                            Prometheus collects production metrics
+                            from the Python application through
+                            a dedicated metrics endpoint.
+                        </p>
+                    </article>
+
+                </section>
+
+                <h2 class="major">Grafana Dashboard</h2>
+
+                <p>
+                    The Grafana dashboard visualizes production
+                    performance, component rejection rates,
+                    assembled CanSats and successfully
+                    packaged products.
+                </p>
+
+                <a href="cansat-grafana.png">
+                    <img class="hero-image"
+                         src="cansat-grafana.png"
+                         alt="CanSat Grafana monitoring dashboard" />
+                </a>
+
+                <h2 class="major" style="margin-top: 40px;">
+                    Learning Outcomes
+                </h2>
+
+                <p>
+                    This project developed my understanding of
+                    automated manufacturing systems, object-oriented
+                    programming, graphical interfaces, database
+                    integration, software monitoring and
+                    version control.
+                </p>
+
+                <p>
+                    The production line is a software simulation
+                    rather than a physical manufacturing system.
+                    ChatGPT was used as a development and
+                    troubleshooting assistant.
+                </p>
+
+                <a href="https://github.com/SafiaBH/CanSat-Production-Line"
+                   class="button icon brands fa-github"
+                   target="_blank" rel="noopener noreferrer">
+                    View Source Code
+                </a>
 
             </div>
         </section>
